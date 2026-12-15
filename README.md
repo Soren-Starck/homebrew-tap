@@ -12,6 +12,7 @@ Codex and Cursor usage.
 | [IconWright](https://starck.studio/iconwright) | Makes Liquid Glass app icons from a sentence or your old icon | `brew install --cask iconwright` |
 | [LiveTide](https://starck.studio/livetide) | Calm moving scenes for your desktop | `brew install --cask livetide` |
 | [MessageProof](https://starck.studio/messageproof) | Exports a Messages conversation as a numbered PDF | `brew install --cask messageproof` |
+| [TurtleBar](https://turtlebar.app/) | Toggles Low Power Mode from the menu bar | `brew install --cask turtlebar` |
 
 ## Install
 
